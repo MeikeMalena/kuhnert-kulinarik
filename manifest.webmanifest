@@ -1,0 +1,29 @@
+{
+  "name": "Kuhnert Kulinarik",
+  "short_name": "Kulinarik",
+  "description": "Kuhnert Kulinarik – damit die Jungs nicht verhungern",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E5EBE4",
+  "theme_color": "#E5EBE4",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
